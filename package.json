@@ -1,0 +1,41 @@
+{
+  "name": "flexoki-continued",
+  "displayName": "Flexoki Continued",
+  "description": "An inky color scheme for prose and code, inspired by analog printing inks and warm shades of paper.",
+  "version": "0.0.0",
+  "publisher": "kepano",
+  "author": {
+    "name": "Steph Ango"
+  },
+  "contributors": [
+    {
+      "name": "DrkXo",
+      "url": "https://github.com/DrkXo"
+    }
+  ],
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kepano/flexoki"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Flexoki Continued Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Flexoki-Dark-color-theme.json"
+      },
+      {
+        "label": "Flexoki Continued Light",
+        "uiTheme": "vs",
+        "path": "./themes/Flexoki-Light-color-theme.json"
+      }
+    ]
+  }
+}
